@@ -1,0 +1,135 @@
+{% load cms_tags sekizai_tags %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>MediCloud – Telehealth SaaS Landing Page Template (Tailwind CSS)</title>
+  {% render_block "css" %}
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="apple-touch-icon" sizes="180x180" href="{% static 'assets/images/favicon_io/apple-touch-icon.png' %}">
+  <link rel="icon" type="image/png" sizes="32x32" href="{% static 'assets/images/favicon_io/favicon-32x32.png' %}">
+  <link rel="icon" type="image/png" sizes="16x16" href="{% static 'assets/images/favicon_io/favicon-16x16.png' %}">
+  <link rel="manifest" href="{% static 'assets/site.webmanifest' %}">
+
+  <script type="module" src="{% static 'assets/js/index.js' %}"></script>
+  <link rel="stylesheet" href="{% static 'assets/index.css' %}">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-md bg-white border-bottom sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-inline-flex gap-2 align-items-center lh-1" href="index.html">
+
+     <img src="{% static 'assets/images/medicloud-logo.svg' %}" alt="MediCloud Logo" class="img-fluid logo">
+        
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-md-0">
+          <li class="nav-item"><a href="#features" class="nav-link fw-semibold text-dark">Features</a></li>
+          <li class="nav-item"><a href="#howItWork" class="nav-link fw-semibold text-dark">How It Work</a></li>
+          <li class="nav-item"><a href="#testimonials" class="nav-link fw-semibold text-dark">Testimonails</a></li>
+          <li class="nav-item"><a href="#pricing" class="nav-link fw-semibold text-dark">Pricing</a></li>
+          <li class="nav-item"><a href="#faq" class="nav-link fw-semibold text-dark">Faq</a></li>
+          <li class="nav-item"><a href="{% url 'kontak' %}" class="nav-link fw-semibold text-dark">Kontak</a></li>
+        </ul>
+        <div class="d-flex gap-3 align-items-center">
+          <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">Get a Demo</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  {% cms_toolbar %}
+  {% block content %}{% endblock %}
+
+   <!-- Footer -->
+  <footer class="bg-secondary pt-lg-10  pt-8 text-white-50">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-3 col-12">
+          <div>
+            <h2 class="text-white">MediCloud</h2>
+            <p>Empowering healthcare providers with
+              modern, secure, and intuitive digital clinic
+              tools.</p>
+          </div>
+
+        </div>
+        <div class="col-lg-3 col-6">
+          <div>
+            <h3 class="text-white">Product</h3>
+            <ul class="list-unstyled lh-lg">
+              <li><a href="#" class="text-reset">Telehealth Video</a></li>
+              <li><a href="#" class="text-reset">Patient Portal</a></li>
+              <li><a href="#" class="text-reset">Smart Billing</a></li>
+              <li><a href="#" class="text-reset">ePrescriptions</a></li>
+            </ul>
+
+
+
+
+          </div>
+        </div>
+        <div class="col-lg-3 col-6">
+          <div>
+            <h3 class="text-white">Company</h3>
+            <ul class="list-unstyled lh-lg">
+              <li><a href="#" class="text-reset">About Us</a></li>
+              <li><a href="#" class="text-reset">Careers</a></li>
+              <li><a href="#" class="text-reset">Press Kit</a></li>
+              <li><a href="#" class="text-reset">Security</a></li>
+            </ul>
+
+
+
+
+          </div>
+        </div>
+         <div class="col-lg-3 col-6">
+          <div>
+            <h3 class="text-white">Legal</h3>
+            <ul class="list-unstyled lh-lg">
+              <li><a href="#" class="text-reset">Privacy Policy</a></li>
+              <li><a href="#" class="text-reset">Terms of Service</a></li>
+              <li><a href="#" class="text-reset">HIPAA Compliance</a></li>
+              <li><a href="#" class="text-reset">GDPR</a></li>
+            </ul>
+
+
+
+
+          </div>
+        </div>
+
+      </div>
+      <div class="row border-top py-4 mt-lg-10 mt-6 g-md-0 gy-2 small border-opacity-10 border-white">
+        <div class="col-md-6">
+           <p class="mb-0">© 2026 MediCloud. HIPAA Compliant & Secure.</p>
+           <p class="mb-0">All rights reserved by <a href="https://codescandy.com" class="fw-bold text-white" target="_blank" class="text-reset">Codescandy</a> • Distributed by <a href="https://themewagon.com" class="fw-bold text-white" target="_blank" class="text-reset">ThemeWagon</a></p>
+
+        </div>
+         <div class="col-md-6 d-flex flex-col flex-md-row justify-content-md-end">
+          <p class="mb-0"><span>System Status:</span> <span class="text-white">Operational</span> </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+  <!-- Bootstrap JS -->
+ 
+
+  {% render_block "js" %}
+</body>
+
+</html>

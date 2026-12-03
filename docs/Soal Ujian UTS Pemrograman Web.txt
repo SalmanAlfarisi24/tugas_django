@@ -1,0 +1,20 @@
+A. Soal Ujian
+
+Buatlah sebuah project website sederhana menggunakan Django Framework dengan ketentuan sebagai berikut:
+
+1. Membuat project Django CMS dengan nama project program.
+2. Membuat aplikasi Django CMS dengan nama web.
+3. Menggunakan template HTML :
+   - TI F : GP : https://preview.themewagon.com/gp/
+   - TI G : MEDICLOUD : https://preview.themewagon.com/medicloud/
+4. Pastikan project dapat dijalankan melalui server Django dan halaman website dapat diakses melalui browser dengan mengetikkan di url : 127.0.0.1:8000
+
+
+B. Ketentuan Pengerjaan
+
+1. Nama Folder: Folder utama tempat menyimpan project harus menggunakan nama masing-masing mahasiswa. Contoh : Ahmad_Yasir
+2. Nama Project: Project Django wajib menggunakan nama program.
+3. Nama Aplikasi: Aplikasi Django wajib menggunakan nama web.
+4. Template: Menggunakan template HTML berdasarkan kelas di atas.
+5. Waktu Pengerjaan: 60 menit.
+6. Sifat Ujian: Dikerjakan secara individu dan open book.
